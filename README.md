@@ -1,13 +1,13 @@
 ## Hi there 👋
-## welcome to my GitHub profile😸
+## Welcome to my GitHub profile😸
 
-## Skills
+## 🛠️Skills
 
-- **Languages**:JavaScript,TypeScript,Java,Python
-- **Frameworks**:React,Node.js,Next.js,FastAPI
-- **Tools**:Docker,VSCode,Intellij IDEA,GitHub
+- **Languages**: JavaScript, TypeScript, Java, Python
+- **Frameworks**: React, Node.js, Next.js, FastAPI
+- **Tools**: Docker, VSCode, Intellij IDEA, GitHub
 - **Databases**: PostgreSQL
 
-- 🌱 I’m currently learning ... Java,Intellij IDEA
+ 🌱 I’m currently learning ... Java, Intellij IDEA
 
-自分のペースでゆっくり、しっかり学びを深めていきたいです。
+自分のペースでゆっくり、しっかり学びを深めていきたいです🏃‍♀️
